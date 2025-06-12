@@ -9,5 +9,5 @@
 
 ## Informational Pages
 > ### [Wireframes]()<br/>
-> ### [Features]()<br/>
+> ### [Features](https://github.com/ExcuseMeImJack/TheCinema/wiki/Features)<br/>
 > ### [User Stories]()<br/>
