@@ -1,4 +1,4 @@
-# Hello Movie & Show Lovers!
+# Welcome to TheCinema Wiki!
 My name is Jack! <br/> <br/>
 Ever since a young age I have loved cinematography. <br/> <br/>
 It all started with Jurassic Park- watching Spielberg's rolling camera shots <br/>
