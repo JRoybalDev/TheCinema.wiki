@@ -63,10 +63,14 @@
 
 ---
 
-## 🎯 Interests
+## 🎯 Interests (aka Want to Watch)
 
-- **As a user**, I want to choose my favorite genres, actors, or directors so that the site can personalize recommendations.
-- **As a user**, I want to update my interests anytime to refine the recommendations.
+- **As a user**, I want to mark movies or shows as "Want to Watch" so that I can keep track of content I'm interested in viewing later.
+- **As a user**, I want any title I mark as "Want to Watch" to be automatically added to my default watchlist so I don’t have to add it twice.
+- **As a user**, I want to view and manage my "Want to Watch" list separately from my watched or favorites lists.
+- **As a user**, I want to remove items from my "Want to Watch" list when I decide I no longer want to watch them.
+- **As a user**, I want to receive recommendations based on my "Want to Watch" selections to help me discover similar content.
+- **As a user**, I want to see which of my friends or followed users have marked a movie or show as "Want to Watch" to connect over shared interests.
 
 ---
 
