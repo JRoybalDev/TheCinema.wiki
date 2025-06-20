@@ -12,4 +12,4 @@
 > ### [Features](https://github.com/ExcuseMeImJack/TheCinema/wiki/Features)<br/>
 > ### [User Stories](https://github.com/ExcuseMeImJack/TheCinema/wiki/User-Stories)<br/>
 > ### [Database Schema]()<br/>
-> ### [API Endpoints]()<br/>
+> ### [API Endpoints](https://github.com/ExcuseMeImJack/TheCinema/wiki/API-Endpoints)<br/>
