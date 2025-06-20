@@ -66,9 +66,9 @@ Users will be able to:
 
 ---
 
-### 🎯 Interests
-- Users can select genres, directors, or themes they’re interested in.
-- The site will suggest content and users based on shared interests.
+### 👀 Interests (aka "Want to Watch")
+- Mark content as "Want to Watch".
+- Automatically adds the film or show to the default watchlist.
 
 ---
 
