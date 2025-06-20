@@ -10,6 +10,6 @@
 ## Informational Pages
 > ### [Wireframes]()<br/>
 > ### [Features](https://github.com/ExcuseMeImJack/TheCinema/wiki/Features)<br/>
-> ### [User Stories]()<br/>
+> ### [User Stories](https://github.com/ExcuseMeImJack/TheCinema/wiki/User-Stories)<br/>
 > ### [Database Schema]()<br/>
 > ### [API Endpoints]()<br/>
