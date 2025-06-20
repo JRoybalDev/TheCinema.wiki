@@ -11,3 +11,4 @@
 > ### [Wireframes]()<br/>
 > ### [Features](https://github.com/ExcuseMeImJack/TheCinema/wiki/Features)<br/>
 > ### [User Stories]()<br/>
+> ### [Database Schema]()<br/>
